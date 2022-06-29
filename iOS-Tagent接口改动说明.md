@@ -12,8 +12,11 @@
 
 
 - /status 新增Version参数，如果存在此参数，说明使用的是ios-tagent
+
+以下接口内容发生了改变，速度更快：
+
 - 点击相关的接口：
   - /wda/touchAndHold
-  - /wda/tap/0
+  - /wda/tap
 - 滑动接口：/wda/dragfromtoforduration
 
