@@ -21,8 +21,8 @@ iOS-Tagent master分支是测试过后的，modified_appium_wda分支是最新�
 
 2. 对/status接口新增Version字段，如果存在此字段，说明使用的是iOS-Tagent。
 
-3. 对/status接口中返回的ios字段，在原来包含的ip字段上新增一个wifiIP字段。预期是由ip拿到WiFi的IP，实际上会有返回错误IP的情况，故增加一个获取正确wifiIP的方法并返回。
+3. 对/status接口中返回的ios字段，在原来包含的simulatorVersion和IP字段上新增一个wifiIP字段。原因是IP字段会有返回错误IP的情况，故增加一个获取正确wifiIP的方法并返回结果。
 
-{"ios": {"simulatorVersion"： xxxx, "ip": xxxx}} 改为 {"ios": {"simulatorVersion"： xxxx, "ip": xxxx, "wifiIP": xxxx}}
+    {"ios": {"simulatorVersion"： xxxx, "ip": xxxx}} 改为 {"ios": {"simulatorVersion"： xxxx, "ip": xxxx, "wifiIP": xxxx}}
 
 
