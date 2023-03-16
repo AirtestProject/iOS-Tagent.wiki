@@ -3,7 +3,7 @@
 简要说明：
 
 iOS-Tagent是基于https://github.com/appium/WebDriverAgent.git 仓库master分支commit号为a191d51的定制版（后续会定期拉取最新的提交进行合并）。
-
+iOS-Tagent master分支是测试过后的，modified_appium_wda分支是最新未测试的。
 
 主要改动如下：
 1. 增加快速滑动和点击的接口（保留原有滑动和点击接口不做改动，在airtest中根据wda版本选择性调用），使得在airtestIDE设备窗以及云真机上进行ios手机点击滑动操作时获得更快的响应速度，appium的版本是有明显延迟的（大约1s）。
@@ -21,7 +21,7 @@ iOS-Tagent是基于https://github.com/appium/WebDriverAgent.git 仓库master分�
 
 2. 对/status接口新增Version字段，如果存在此字段，说明使用的是iOS-Tagent。
 
-3.
-
+3. 对/status接口中返回的ios字段，在原来包含的ip字段上新增一个wifiIP字段。预期是由ip拿到WiFi的IP，实际上会有返回错误IP的情况，故增加一个获取正确wifiIP的方法并返回。
+{"ios": {"simulatorVersion"： xxxx, "ip": xxxx}} 改为 {"ios": {"simulatorVersion"： xxxx, "ip": xxxx, "wifiIP": xxxx}}
 
 
