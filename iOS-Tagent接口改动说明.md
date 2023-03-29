@@ -3,6 +3,7 @@
 简要说明：
 
 iOS-Tagent是基于https://github.com/appium/WebDriverAgent.git 仓库master分支commit号为a191d51的定制版（后续会定期拉取最新的提交进行合并）。
+
 分支说明：
 * master 是测试过后的。
 * modified_appium_wda 是最新未测试的。
