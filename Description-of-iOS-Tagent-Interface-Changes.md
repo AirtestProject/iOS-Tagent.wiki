@@ -11,12 +11,12 @@ Branch description:
 
 The main changes are as follows:
 1. Increase the interface of quick sliding and clicking (retain the original sliding and clicking interface without modification, and selectively call it according to the wda version in airtest), so that the ios mobile phone click and slide operation can be obtained more on the airtestIDE device window and the cloud real machine. Fast response speed, appium version has obvious delay (about 1s).
-     * Tap interface for quick tap: /wda/tap data = {'x': x, 'y': y, 'duration': duration}
+     * Tap interface for quick tap: /wda/deviceTap data = {'x': x, 'y': y, 'duration': duration}
 
        Parameter Description:
        * 'x': x, 'y': y click coordinates
        * 'duration' click duration
-     * Quick swipe interface: /wda/swipe data = {'fromX':x1, 'fromY':y1, 'toX':x2, 'toY':y2, 'delay':delay}
+     * Quick swipe interface: /wda/deviceSwipe data = {'fromX':x1, 'fromY':y1, 'toX':x2, 'toY':y2, 'delay':delay}
 
        Parameter Description:
        * 'fromX':x1, 'fromY':y1 sliding start coordinates
