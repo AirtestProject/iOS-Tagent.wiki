@@ -11,12 +11,12 @@ iOS-Tagent是基于https://github.com/appium/WebDriverAgent.git 仓库master分�
 
 主要改动如下：
 1. 增加快速滑动和点击的接口（保留原有滑动和点击接口不做改动，在airtest中根据wda版本选择性调用），使得在airtestIDE设备窗以及云真机上进行ios手机点击滑动操作时获得更快的响应速度，appium的版本是有明显延迟的（大约1s）。
-    * 快速点击的tap接口:/wda/tap data = {'x': x, 'y': y, 'duration': duration}
+    * 快速点击的tap接口:/wda/deviceTap data = {'x': x, 'y': y, 'duration': duration}
 
       参数说明：
       * 'x': x, 'y': y 点击坐标
       * 'duration' 点击持续时间
-    * 快速滑动的swipe接口:/wda/swipe data = {'fromX':x1, 'fromY':y1, 'toX':x2, 'toY':y2, 'delay':delay}
+    * 快速滑动的swipe接口:/wda/deviceSwipe data = {'fromX':x1, 'fromY':y1, 'toX':x2, 'toY':y2, 'delay':delay}
 
       参数说明：
       * 'fromX':x1, 'fromY':y1 滑动起始坐标
